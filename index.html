@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- =====================================================
+         HTML: estructura de nuestra página
+         ===================================================== -->
+
+    <meta charset="UTF-8">
+
+    <title>Hello World chicos de 5to semestre</title>
+
+
+    <!-- =====================================================
+         CSS: aquí diseñamos nuestra página
+         ===================================================== -->
+
+    <style>
+
+        /* =====================================================
+           1. BODY
+           Es toda la página.
+           ===================================================== */
+
+        body {
+
+            /* Color del fondo */
+            background-color: #ecc415;
+
+            /* Tipo de letra */
+            font-family: Arial, sans-serif;
+
+            /* Quitamos el margen que pone el navegador */
+            margin: 0;
+
+            /* Color general del texto */
+            color: #059afd;
+
+        }
+
+
+        /* =====================================================
+           2. HEADER
+           Es la parte superior de nuestra página.
+           ===================================================== */
+
+        header {
+
+            background-color: #5e4edc;
+
+            color: rgb(6, 229, 245);
+
+            text-align: center;
+
+            padding: 40px;
+
+        }
+
+
+        /* =====================================================
+           3. TÍTULO
+           ===================================================== */
+
+        h1 {
+
+            font-size: 60px;
+
+            margin: 0;
+
+        }
+
+
+        /* =====================================================
+           4. SUBTÍTULO
+           ===================================================== */
+
+        header p {
+
+            font-size: 18px;
+
+        }
+
+
+        /* =====================================================
+           5. SECCIÓN PRINCIPAL
+           ===================================================== */
+
+        .contenido {
+
+            text-align: center;
+
+            padding: 40px;
+
+        }
+
+
+        /* =====================================================
+           6. TARJETAS
+
+           Cada tarjeta puede contener texto,
+           imágenes o GIFs.
+           ===================================================== */
+
+        .tarjeta {
+
+            background-color: white;
+
+            width: 250px;
+
+            margin: 20px auto;
+
+            padding: 20px;
+
+            border-radius: 15px;
+
+            /* Una pequeña sombra */
+            box-shadow: 5px 5px 0px #222;
+
+        }
+
+
+        /* =====================================================
+           7. IMÁGENES Y GIFS
+
+           IMPORTANTE:
+           Aquí es donde después pondremos los GIFs.
+           ===================================================== */
+
+        .tarjeta img {
+
+            width: 180px;
+
+            height: auto;
+
+        }
+
+
+        /* =====================================================
+           8. HOVER
+
+           :hover significa:
+
+           "cuando el mouse pase encima"
+
+           Vamos a cambiar el color y tamaño.
+           ===================================================== */
+
+        .tarjeta:hover {
+
+            background-color: #0cc0fd;
+
+            transform: scale(1.05);
+
+            cursor: pointer;
+
+        }
+
+
+        /* =====================================================
+           9. BOTÓN
+           ===================================================== */
+
+        .boton {
+
+            display: inline-block;
+
+            background-color: #199bfe;
+
+            color: rgb(255, 238, 7);
+
+            padding: 12px 25px;
+
+            margin-top: 15px;
+
+            border-radius: 10px;
+
+            text-decoration: none;
+
+        }
+
+
+        /* =====================================================
+           HOVER DEL BOTÓN
+           ===================================================== */
+
+        .boton:hover {
+
+            background-color: #f60d81;
+
+        }
+
+
+        /* =====================================================
+           10. FOOTER
+
+           Es la parte inferior de la página.
+           ===================================================== */
+
+        footer {
+
+            background-color: #b309f7;
+
+            color: rgb(5, 176, 239);
+
+            text-align: center;
+
+            padding: 20px;
+
+            margin-top: 40px;
+
+        }
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+         Parte superior
+         ===================================================== -->
+
+    <header>
+
+        <h1>Hello World!</h1>
+
+        <p>
+            Bienvenid@ a mi primera página web
+        </p>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+         ===================================================== -->
+
+    <section class="contenido">
+
+
+        <h2>
+            Mi pequeño rincón de Internet
+        </h2>
+
+
+        <p>
+            la primera pagina que hago.
+        </p>
+
+
+
+        <!-- =================================================
+             PRIMERA TARJETA
+             ================================================= -->
+
+        <div class="tarjeta">
+
+            <h2>
+                ¡Hola!
+            </h2>
+
+
+            <!-- =================================================
+                 AQUÍ PODEMOS PONER UN GIF
+
+                 Cambia la URL por tu propio GIF.
+
+                 Ejemplo:
+
+                 <img src="mi-gif.gif">
+
+                 ================================================= -->
+
+            <img
+                src="https://media.tenor.com/M27mPcJgzI8AAAAi/dancing-spinosaurus.gif"
+                alt="GIF de bienvenida"
+            >
+
+
+            <p>
+                Este es mi primer GIF.
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             SEGUNDA TARJETA
+             ================================================= -->
+
+        <div class="tarjeta">
+
+            <h2>
+                Mi mundo
+            </h2>
+
+
+            <!-- AQUÍ PUEDEN PONER OTRO GIF -->
+
+            <img
+                src="https://media.tenor.com/sOKgtT3t9PEAAAAi/wave-wave-hello.gif"
+                alt="GIF decorativo"
+            >
+
+
+            <p>
+                hola soy irving soy muy afisionado a los dinosaurios y por eso me represento como un t rex rojo dale aqui para que me conoscas.
+            </p>
+
+        </div>
+
+
+
+        <div class="tarjeta">
+
+            <h2>
+                Mi mundo
+            </h2>
+
+
+            <!-- AQUÍ PUEDEN PONER OTRO GIF -->
+
+            <img
+                src="https://web.archive.org/web/20011030021809im_/http://www.geocities.com/SoHo/Study/6425/people4.gif"
+                alt="GIF decorativo"
+            >
+
+
+            <p>
+                me gusta crear historias con mas cosas relacionadas a este tema .
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             BOTÓN
+             ================================================= -->
+
+        <a href="#" class="boton">
+
+            ¡Haz clic!
+
+        </a>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+
+         Pie de página
+         ===================================================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Mi página web
+        </p>
+
+        <p>
+            Hecho con HTML + CSS
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
